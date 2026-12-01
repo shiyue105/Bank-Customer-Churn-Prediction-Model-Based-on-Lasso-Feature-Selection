@@ -106,4 +106,10 @@ These insights demonstrate how statistical modeling can support data-driven cust
 
 - **R**
 - `glmnet` – Lasso regularization and feature selection
-- `tid
+- `tidyverse` – Data manipulation
+- `pROC` – ROC curve and AUC evaluation
+- Logistic Regression
+- Statistical Hypothesis and Model Evaluation
+
+**Course:** MATH 3710 – Statistical Data Analysis  
+**Project Date:** May 2025
